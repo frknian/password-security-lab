@@ -1,0 +1,67 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Password Security Lab",
+  "mainBinaryName": "Password Security Lab",
+  "version": "0.1.0",
+  "identifier": "com.passwordsecuritylab.desktop",
+  "build": {
+    "beforeDevCommand": "npm.cmd run dev",
+    "beforeBuildCommand": "npm.cmd run build",
+    "devUrl": "http://127.0.0.1:1420",
+    "frontendDist": "../frontend/dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Password Security Lab",
+        "width": 1360,
+        "height": 760,
+        "minWidth": 1024,
+        "minHeight": 640,
+        "resizable": true,
+        "fullscreen": false
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; connect-src 'self' http://127.0.0.1:*; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "nsis"
+    ],
+    "publisher": "Password Security Lab",
+    "category": "Education",
+    "copyright": "Copyright (c) 2026 Password Security Lab",
+    "shortDescription": "Parola güvenliği eğitim ve simülasyon platformu.",
+    "longDescription": "Parola Güvenliği Eğitim ve Simülasyon Platformu; local-first çalışan, parola analizleri ve kontrollü lab simülasyonları üreten modern bir desktop güvenlik eğitimi uygulamasıdır.",
+    "externalBin": [
+      "binaries/backend-server"
+    ],
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.png",
+      "icons/icon.ico"
+    ],
+    "windows": {
+      "nsis": {
+        "installMode": "currentUser",
+        "installerIcon": "icons/icon.ico",
+        "uninstallerIcon": "icons/icon.ico",
+        "languages": [
+          "Turkish",
+          "English"
+        ],
+        "displayLanguageSelector": false,
+        "startMenuFolder": "Password Security Lab",
+        "installerHooks": "nsis/installer-hooks.nsh"
+      },
+      "wix": {
+        "language": "tr-TR"
+      }
+    }
+  }
+}

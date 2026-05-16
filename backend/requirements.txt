@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+pydantic
+httpx
+bcrypt
+argon2-cffi
+SQLAlchemy
+alembic

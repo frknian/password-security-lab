@@ -1,0 +1,58 @@
+.env
+*.env
+
+node_modules/
+target/
+dist/
+build/
+
+reports/
+data/
+__pycache__/
+*.pyc
+
+desktop/frontend/.env
+desktop/frontend/node_modules/
+desktop/frontend/dist/
+
+desktop/src-tauri/target/
+
+# Environment / secrets
+.env
+*.env
+desktop/frontend/.env
+
+# Dependencies
+node_modules/
+desktop/frontend/node_modules/
+
+# Build outputs
+target/
+desktop/src-tauri/target/
+dist/
+build/
+desktop/frontend/dist/
+
+# Generated app data
+reports/
+data/
+diagnostics/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Logs
+*.log
+sidecar-test.stderr.log
+sidecar-test.stdout.log
+
+# Release packages kept outside git
+Password-Security-Lab-Release/
+
+# Local tool folders
+.claude/
+
+# Optional: ignore unrelated nested project if it is not part of this repo
+network-security-lab/
